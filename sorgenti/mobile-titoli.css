@@ -1,0 +1,13 @@
+/* Fabio 2026-12-15 (mobile): titoli di sezione più piccoli, hero invariata; testi riequilibrati */
+@media(max-width:860px){:root{--t-2:36px}
+main h2.c-7,main h2.c-8,.cls2 h2{font-size:36px!important;line-height:1.08}
+main .cls2 h2.c-8,.cls2 h2{font-size:40px!important}
+.cdn h3{font-size:27px!important}
+.stk h3,.lv h3{font-size:25px!important}
+html main .txt.txt{font-size:16px!important}
+.nin{font-size:22px!important}}
+@media(max-width:380px){:root{--t-2:33px}main h2.c-7,main h2.c-8{font-size:33px!important}main .cls2 h2.c-8,.cls2 h2{font-size:36px!important}}
+/* Icone nelle sezioni chiare: grigi deciso (Fabio 2026-12-15) */
+html:not(.dkt) main :is(.mpl,.paper) .ic{background:#D8D9D4!important;color:#4A4C49!important;box-shadow:none!important}
+html:not(.dkt) main :is(.mpl,.paper) .ic svg{filter:none!important}
+@media(max-width:860px){.slot[data-s=adozione] h2 br{display:none}}

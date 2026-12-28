@@ -1,0 +1,3 @@
+/* Titolini delle sezioni scure in lime (Fabio, 2026-12-15 10:49) */
+html body main section.night :is(.hd>.lab,.w>.lab.blk,.stick>.lab){color:#8EFF01!important}
+html.dkt body main section:is(.mpl,.paper) :is(.hd>.lab,.w>.lab.blk,.stick>.lab){color:#8EFF01!important}

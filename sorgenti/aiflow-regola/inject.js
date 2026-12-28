@@ -1,0 +1,10 @@
+(function f(){var w=document.querySelectorAll('.fw');if(!w.length)return setTimeout(f,30);
+w.forEach(function(x){var s=x.closest('.scr');if(s){s.className='scr rwf';s.innerHTML="<p class=\"rw-h\">Nuovo flow</p><div class=\"rw-in\"><span class=\"rw-typ\" data-txt=\"Quando una fattura passiva è scaduta da 15 giorni, avvisa l'Amministrazione via email.\"></span><i class=\"rw-car\"></i></div><div class=\"rw-rl\"><div class=\"rw-b rw1\"><span>Quando</span><b>Fattura passiva scaduta da 15 giorni</b></div><div class=\"rw-b rw2\"><span>Allora</span><b>Avviso ad Amministrazione · email</b></div></div><div class=\"rw-act rw3\"><i class=\"rw-tg\"></i><b>Flow attivo</b><span>controllo ogni mattina</span></div><div class=\"rw-res rw4\"><p>Primo controllo · 3 fatture trovate</p><div class=\"rw-r\"><b>Fattura 2291</b><span>Fornitore Alfa · 4.200 €</span></div><div class=\"rw-r\"><b>Fattura 2264</b><span>Beta Logistica · 1.850 €</span></div><div class=\"rw-r\"><b>Fattura 2240</b><span>Gamma Srl · 7.300 €</span></div></div>"}});(function(){var mo=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+function rw(el){if(el._rwd)return;el._rwd=1;var ty=el.querySelector('.rw-typ'),txt=ty.getAttribute('data-txt'),T=[];
+function L(f,d){T.push(setTimeout(f,d))}
+function run(){T.forEach(clearTimeout);T=[];el.className=el.className.replace(/\s*rw-(o\d|on|out|ty)\b/g,'');ty.textContent='';
+ if(!mo){ty.textContent=txt;el.classList.add('rw-ty','rw-o1','rw-o2','rw-o3','rw-on','rw-o4');return}
+ var n=0;function k(){ty.textContent=txt.slice(0,++n);if(n<txt.length)L(k,38);else{el.classList.add('rw-ty');L(function(){el.classList.add('rw-o1')},500);L(function(){el.classList.add('rw-o2')},1000);L(function(){el.classList.add('rw-o3')},1700);L(function(){el.classList.add('rw-on')},2300);L(function(){el.classList.add('rw-o4')},3000);L(function(){el.classList.add('rw-out')},8000);L(run,8700)}}L(k,700)}
+el._r=run;run()}
+window.rwInit=function(){document.querySelectorAll('.scr.rwf').forEach(rw)};rwInit()})();
+})();

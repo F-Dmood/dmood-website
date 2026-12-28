@@ -1,0 +1,43 @@
+# Fabio 28/12 13:37: prova degli effetti 4 (cifre che si compongono), 5 (quadratino che pulsa), 24 (cambio di tono tra sezioni), 30 (menu in vetro allo scroll).
+# (28/12 15:11: tolti cambio di tono e interruttore; 4 e 5 sempre attivi) Interruttore «Effetti in prova» in basso a sinistra (localStorage dm-fx). Classe html.fxp.
+# Fabio 28/12 13:38: menu in alto = solo «Manifesto» con freccia (al posto di Parliamone e dei link).
+import re
+CSS=r"""
+html.fxm *,html.fxm *::before{transition:none!important}
+/* 4 cifre */
+html.fxp [data-mn]{display:none!important}
+.fx4d{display:none}html.fxp .fx4d{display:inline}
+html.fxp .fx4d span{display:inline-block}
+html.fxp .mngo .fx4d span{animation:fx4 .7s cubic-bezier(.2,.7,.1,1) both}
+@keyframes fx4{from{opacity:0;transform:translateY(.35em)}to{opacity:1;transform:none}}
+/* 5 quadratino */
+@keyframes fx5{0%{box-shadow:0 0 0 0 rgba(142,255,1,.65)}100%{box-shadow:0 0 0 8px rgba(142,255,1,0)}}
+html.fxp .lab.in::before{animation:fx5 1.1s ease-out .2s 2}
+/* Fabio 28/12 15:11: via il + dai moduli Intelligence, titolo più largo */
+html body main .slot[data-s=intelligence] .cdh .rb{display:none!important}
+html body main .slot[data-s=intelligence] p.nl{max-width:none!important}
+/* Fabio 28/12 15:21: niente trasparenza sulle card di Cosa comprende al passaggio; dentro gli schermi niente dissolvenza, solo una piccola salita */
+html body main .slot[data-s=intelligence] .ma .cd,html body main .slot[data-s=intelligence] .ma:has(.cd:hover) .cd:not(:hover){opacity:1!important}
+html body main .slot[data-s=intelligence] .alt.on .blk.ma>article.cd.rv.in{opacity:1!important}
+html body .mn .mn-in{opacity:1!important;transform:translateY(6px);transition:transform .5s cubic-bezier(.2,.7,.1,1) var(--d,.1s)!important}
+html body .mn .mngo .mn-in{transform:none}
+/* Fabio 28/12 15:12: pulsante Scarica nel Manifesto su telefono, solo il cerchio con la freccia */
+@media(max-width:860px){html body .mf .mf-dl{width:auto!important;padding:5px!important;gap:0!important;background:transparent!important}html body .mf .mf-dl::after{width:34px;height:34px;background:#8EFF01!important;color:#0B0C0D!important}}
+@media (prefers-reduced-motion: reduce){html.fxp .lab.in::before,html.fxp .mngo .fx4d span,html.fxp header.nv.fx30{animation:none}}
+"""
+JS=r"""(function(){var R=document.documentElement,k='dm-fx';
+function fmt(v,f){var r=String(Math.round(v));return f==='k'?r.replace(/\B(?=(\d{3})+(?!\d))/g,'.'):r}
+document.querySelectorAll('[data-mn]').forEach(function(e){var s=document.createElement('span');s.className='fx4d';fmt(+e.dataset.mn,e.dataset.f).split('').forEach(function(c,i){var d=document.createElement('span');d.textContent=c;d.style.animationDelay=(i*.07)+'s';s.appendChild(d)});e.after(s)});
+R.classList.add('fxp');})();"""
+# Fabio 28/12 15:25: le CTA «Parliamone» aprono il calendario Cal.com come sul sito attuale (dmood/30min, vista mese, colore lime)
+CAL=r"""<script>(function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+try{Cal("init","30min",{origin:"https://cal.com"});Cal.ns["30min"]("ui",{"styles":{"branding":{"brandColor":"#8EFF01"}},"hideEventTypeDetails":false,"layout":"month_view"})}catch(e){}
+(function(){var U='https://cal.com/dmood/30min';function isCta(a){if(!a||a.tagName!=='A')return false;var t=(a.textContent||'').trim().toLowerCase();return /^(parliamone|let.s talk)/.test(t)&&(a.getAttribute('href')==='#'||a.getAttribute('href')===U)}
+function mark(){document.querySelectorAll('a').forEach(function(a){if(isCta(a)){a.href=U;a.target='_blank';a.rel='noopener'}})}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!isCta(a))return;e.preventDefault();var ok=false;try{if(window.Cal&&Cal.ns&&Cal.ns['30min']&&document.querySelector('script[src*="app.cal.com/embed"]')&&window.Cal.__ready!==false){Cal.ns['30min']('modal',{calLink:'dmood/30min',config:{layout:'month_view'}});ok=true}}catch(x){}
+ setTimeout(function(){if(!document.querySelector('cal-modal-box,cal-floating-button,[class*="cal-modal"]'))window.open(U,'_blank','noopener')},ok?1500:0)},true);
+mark();addEventListener('load',mark);setTimeout(mark,1500);setTimeout(mark,4000)})();</script>"""
+def apply_fx(h):
+    i=h.index('<nav class="glass" aria-label="Principale">');j=h.index('</nav>',i)
+    h=h[:i]+'<nav class="glass" aria-label="Principale"><a class="btn mf-open" href="#manifesto">Manifesto</a>'+h[j:]
+    return h.replace('</body>','<style>'+CSS+'</style><script>'+JS+'</script>'+CAL+'</body>',1)

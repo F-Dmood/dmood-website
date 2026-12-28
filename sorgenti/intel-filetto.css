@@ -1,0 +1,9 @@
+/* Schermi dei moduli Dmood Intelligence: stesso fondo della sezione con filetto, come i box di «Cos'è l'AI First?» (Fabio, 2026-12-15 10:50) */
+html body.vd section.ic4s.pal .scr,html body.vd section.ic4s.pal .dk2 .scr{background:#0E1A12!important;box-shadow:inset 0 0 0 1px rgba(238,242,234,.12)!important}
+/* Anche in modalità Nero (Fabio, 2026-12-15 11:12): card e schermi sul fondo della sezione, con filetto */
+html.nr body section.ic4s.pal .cd:not(.bare),html.nr body section.ic4s.pal .dk2 .cd:not(.bare){background:#121314!important;box-shadow:inset 0 0 0 1px rgba(238,242,234,.12)!important}
+html.nr body section.ic4s.pal .scr,html.nr body section.ic4s.pal .dk2 .scr{background:#121314!important;box-shadow:inset 0 0 0 1px rgba(238,242,234,.12)!important}
+/* Nero: testi degli schermi chiari sul fondo scuro (Fabio, 2026-12-15 11:24) */
+html.nr body section.ic4s.pal .scr{color:#EEF2EA!important}
+html.nr body section.ic4s.pal .scr .msg{color:#0B0C0D!important}
+html.nr body section.ic4s.pal .scr .br div{background:#2A2B2E!important}html.nr body section.ic4s.pal .scr .br s{background:#8EFF01!important}
