@@ -58,3 +58,7 @@ html[data-hx] body main .slot:not([data-s=hero]) .alt.on h3{font-weight:640!impo
 html[data-hx] body main .slot[data-s=hero] h1{font-weight:600!important}
 /* footer su telefono senza «Esplora» */
 @media(max-width:860px){html body footer div:has(>nav.fz-v){display:none!important}}
+/* tutti i componenti sullo sfondo scuro di AI Governance; solo gli schermi interni hanno un fondo diverso (Fabio 28/12) */
+.hx.hx .hx-c{background:transparent;border-color:var(--ln2)}
+/* logo Dan John più piccolo nel nastro dei clienti (Fabio 28/12) */
+html body main .cp img[src*=danjohn]{transform:scale(.74);margin-inline:-14px!important}
