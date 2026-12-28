@@ -29,7 +29,10 @@
 .m-pd{display:grid;grid-template-columns:1fr 1fr;gap:10px;flex:1}
 .m-pd>div{display:flex;flex-direction:column;justify-content:flex-end;gap:6px;padding:16px;border-radius:14px;background:#18191B;border:1px solid rgba(238,242,234,.06);color:#9AA096;font-size:14px}
 .mnm .m-n{font-size:52px;line-height:1;letter-spacing:-.05em}.m-pd>.on{background:#8EFF01;color:#0D0E0F}.m-pd>.on .m-n{color:#0D0E0F}
-@media(min-width:861px){.hx .pari .hx-at .mn-dp{flex:1;align-self:stretch;align-items:flex-end}.hx .pari .hx-at .mn-dpp{width:auto!important;height:calc(100% - 8px);justify-content:space-between;aspect-ratio:1/1.414;gap:9px;padding:22px 20px}.hx .pari .hx-at .mn-dpp i{height:5px}.hx .pari .hx-at .mn-dpp i.h{height:9px}}
+/* chat di My Agent: anteprima piccola, messaggi distribuiti in altezza */
+.hx .pari .hx-at .mn-dpp{width:100px!important}
+@media(min-width:861px){.hx .pari .hx-at .mn-c{gap:14px;justify-content:space-between}.hx .pari .hx-at .mn-dpp{width:116px!important}}
+@media(min-width:1241px){.hx .pari .hx-at .mn-q,.hx .pari .hx-at .mn-a>div{font-size:15px;padding:13px 16px}.hx .pari .hx-at .mn-dpp{width:132px!important}}
 @media(max-width:1240px) and (min-width:861px){.hx .pari .hx-r{gap:22px!important}.hx .pari .hx-r .scr.mn{padding:16px 16px 12px!important}.hx .pari .hx-li b{font-size:13.5px}.m-gr>div,.m-st>div{padding:11px}.m-gr b,.m-st b,.m-2 b{font-size:13px}.m-2{gap:14px}.m-2>div+div{padding-left:14px}.m-ex{gap:16px;grid-template-columns:100px 1fr}.m-fl b{font-size:15px}.m5 .hx-li b{gap:8px}}
 @media(max-width:480px){.m-gr>div,.m-st>div{padding:11px}.m-gr b,.m-st b{font-size:13px}.m-2 b{font-size:14px}.m-2{gap:16px}.m-2>div+div{padding-left:16px}.m-st .mn-l{font-size:10px!important}}
 /* card del Perché: compaiono prima dell'arrivo, movimento breve (Fabio 28/12) */
@@ -39,3 +42,12 @@ html body main .slot[data-s=perche] .rv.in{transform:none}
 @media(max-width:480px){.hx .m-gr{gap:8px}.hx .m-gr>div{padding:11px 9px}.hx .m-gr b{font-size:12px;letter-spacing:-.02em}}
 /* «AI First.» nella hero in bianco (Fabio 28/12) */
 html body main .slot[data-s=hero] h1 em.lime,html body main .slot[data-s=hero] h1 em.lime *{color:#F1F1EF!important;-webkit-text-fill-color:#F1F1EF!important}
+@media(min-width:861px) and (max-width:1000px){.hx .m-gr{gap:6px}.hx .m-gr>div{padding:9px 6px}.hx .m-gr b{font-size:11.5px;letter-spacing:-.025em}.hx .m-st{gap:6px}.hx .m-st>div{padding:10px 8px}.hx .m-st .mn-l{font-size:9.5px!important}}
+@media(max-width:400px){.hx .m-gr{gap:6px}.hx .m-gr>div{padding:11px 7px}}
+/* telefono e colonna unica: My Agent alto come gli altri componenti */
+@media(max-width:860px){.hx .pari .hx-at .mn-hd,.hx .pari .hx-at .mn-dp~*{display:none!important}
+.hx .pari .hx-at .scr.mn{padding:18px 18px 16px!important;min-height:0!important}
+.hx .pari .hx-at .mn-c{gap:10px;min-height:0}.hx .pari .hx-at .mn-q,.hx .pari .hx-at .mn-a{max-width:100%}.hx .pari .hx-at .mn-q,.hx .pari .hx-at .mn-a>div{font-size:13px;line-height:1.35;padding:9px 12px}
+.hx .pari .hx-at .mn-dp{align-items:center;gap:12px;margin-top:0}.hx .pari .hx-at .mn-dpp{width:46px!important;padding:6px 5px;gap:2.5px;border-radius:4px}.hx .pari .hx-at .mn-dpp i{height:2px}.hx .pari .hx-at .mn-dpp i.h{height:3px;margin-bottom:1px}.hx .pari .hx-at .mn-dpp i.t{height:2px;margin-top:1px}
+.hx .pari .hx-at .mn-dph{display:grid;grid-template-columns:auto auto;align-items:center;justify-content:start;gap:3px 8px}.hx .pari .hx-at .mn-dph .mn-g{grid-column:1/-1}}
+@media(max-width:860px){.hx .pari .hx-at .mn-dpp i:nth-child(n+10){display:none}.hx .pari .hx-at .mn-dpp{width:40px!important}}

@@ -41,6 +41,9 @@ html body main .slot[data-s=perche] .alt.on .pq6>.rv:nth-child(5){transition-del
 html body main .slot[data-s=perche] .alt.on .pq6>.rv:nth-child(6){transition-delay:.2s!important}
 /* Fabio 28/12 16:25: in hero «AI First.» del titolo bianco come il resto (non lime) */
 html body main .slot[data-s=hero] h1 em.lime,html.aifw body main .slot[data-s=hero] h1 em.lime{color:#fff!important;-webkit-text-fill-color:#fff!important;background:none!important}
+/* Fabio 28/12 16:31: cursore sempre sopra a tutto (anche al riquadro cookie) */
+html body .dmc{z-index:2147483647!important}html body #ck{z-index:2147483600!important}
+html body main .slot[id]{scroll-margin-top:0}
 /* Fabio 28/12 15:12: pulsante Scarica nel Manifesto su telefono, solo il cerchio con la freccia */
 @media(max-width:860px){html body .mf .mf-dl{width:auto!important;padding:5px!important;gap:0!important;background:transparent!important}html body .mf .mf-dl::after{width:34px;height:34px;background:#8EFF01!important;color:#0B0C0D!important}}
 @media (prefers-reduced-motion: reduce){html.fxp .lab.in::before,html.fxp .mngo .fx4d span,html.fxp header.nv.fx30{animation:none}}
@@ -49,6 +52,11 @@ JS=r"""(function(){var R=document.documentElement,k='dm-fx';
 function fmt(v,f){var r=String(Math.round(v));return f==='k'?r.replace(/\B(?=(\d{3})+(?!\d))/g,'.'):r}
 document.querySelectorAll('[data-mn]').forEach(function(e){var s=document.createElement('span');s.className='fx4d';fmt(+e.dataset.mn,e.dataset.f).split('').forEach(function(c,i){var d=document.createElement('span');d.textContent=c;d.style.animationDelay=(i*.07)+'s';s.appendChild(d)});e.after(s)});
 R.classList.add('fxp');
+/* Fabio 28/12 16:31: il menu del footer porta alle sezioni */
+var SEC={'il modello':'chisiamo','piattaforma':'intelligence','clienti':'chiusura','formazione':'adozione','supporto operativo':'operativo'};
+Object.keys(SEC).forEach(function(k){var sl=document.querySelector('.slot[data-s='+SEC[k]+']');if(sl&&!sl.id)sl.id=k==='il modello'?'modello-ai-first':k==='piattaforma'?'dmood-intelligence':k==='clienti'?'clienti':SEC[k]});
+document.querySelectorAll('footer a').forEach(function(a){var t=(a.textContent||'').trim().toLowerCase();if(SEC[t]&&(a.getAttribute('href')||'#')==='#'){var sl=document.querySelector('.slot[data-s='+SEC[t]+']');if(sl)a.setAttribute('href','#'+sl.id)}});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('footer a[href^="#"]');if(!a)return;var id=a.getAttribute('href').slice(1);if(!id||id==='manifesto')return;var el=document.getElementById(id);if(!el)return;e.preventDefault();var y=el.getBoundingClientRect().top+scrollY;scrollTo({top:y,behavior:'smooth'});history.replaceState(null,'','#'+id)});
 /* Perché: le card entrano appena la griglia si avvicina allo schermo */
 var pq=document.querySelector('.slot[data-s=perche] .alt.on .pq6');if(pq&&'IntersectionObserver' in window){var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){[].forEach.call(pq.children,function(c){c.classList.add('in')});o.disconnect()}})},{rootMargin:'0px 0px 15% 0px'});o.observe(pq)}
 })();"""
