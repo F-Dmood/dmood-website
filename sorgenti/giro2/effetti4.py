@@ -39,6 +39,8 @@ html body main .slot[data-s=perche] .alt.on .pq6>.rv:nth-child(3){transition-del
 html body main .slot[data-s=perche] .alt.on .pq6>.rv:nth-child(4){transition-delay:.12s!important}
 html body main .slot[data-s=perche] .alt.on .pq6>.rv:nth-child(5){transition-delay:.16s!important}
 html body main .slot[data-s=perche] .alt.on .pq6>.rv:nth-child(6){transition-delay:.2s!important}
+/* Fabio 28/12 16:25: in hero «AI First.» del titolo bianco come il resto (non lime) */
+html body main .slot[data-s=hero] h1 em.lime,html.aifw body main .slot[data-s=hero] h1 em.lime{color:#fff!important;-webkit-text-fill-color:#fff!important;background:none!important}
 /* Fabio 28/12 15:12: pulsante Scarica nel Manifesto su telefono, solo il cerchio con la freccia */
 @media(max-width:860px){html body .mf .mf-dl{width:auto!important;padding:5px!important;gap:0!important;background:transparent!important}html body .mf .mf-dl::after{width:34px;height:34px;background:#8EFF01!important;color:#0B0C0D!important}}
 @media (prefers-reduced-motion: reduce){html.fxp .lab.in::before,html.fxp .mngo .fx4d span,html.fxp header.nv.fx30{animation:none}}
