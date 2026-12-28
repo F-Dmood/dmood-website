@@ -1,0 +1,30 @@
+/* terzo giro: bento, My Agent in alto e AI Governance in chiusura */
+.hx-26,.hx-57,.hx-tl2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.hx-57{grid-template-columns:5fr 7fr}.hx-57.inv{grid-template-columns:7fr 5fr}
+.hx-26 .scr.mn,.hx-57 .scr.mn{min-height:300px!important;flex:1 0 auto}.hx-26 .mn-g2,.hx-57 .mn-g2{min-height:0!important}.hx-26 .mn-c,.hx-57 .mn-c{min-height:0;height:100%}
+.hx-57 .hx-t{min-height:3.5em}
+.hx .hx-wm .mn-mx i{aspect-ratio:auto;height:40px}.hx .hx-wm .mn-c{min-height:0}.hx .hx-wm .scr.mn{min-height:0!important}
+.hx .hx-c.out{background:transparent;border-color:var(--ln2)}
+/* My Agent in verticale */
+.hx .hx-av .mn-c{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto 1fr;column-gap:clamp(24px,5vw,80px);min-height:0}
+.hx .hx-av .mn-hd{grid-column:1/-1}.hx .hx-av .mn-q{grid-column:1;justify-self:end}.hx .hx-av .mn-a{grid-column:1;justify-self:start}.hx .hx-av .mn-dp{grid-column:2;grid-row:2/4;margin:0}
+/* Governance con quattro riquadri in fila */
+.hx .hx-g4 .mn-g2{grid-template-columns:repeat(4,minmax(0,1fr));min-height:150px}.hx .hx-g4 .scr.mn{min-height:0!important}
+.hx .hx-g4 .mn-stk{margin-top:auto}
+.hx .hx-3 .sm .hx-t{min-height:0}.hx .hx-3 .hx-c.sm{padding:32px var(--pd);justify-content:flex-start}
+/* strumenti uniti in un solo box */
+.hx .hx-uni{padding:0;display:block}.hx-uni .hx-3{gap:0}.hx .hx-uni .hx-3 .hx-c{border:0;border-radius:0;background:transparent}.hx .hx-uni .hx-3 .hx-c+.hx-c{border-left:1px solid var(--ln)}
+/* uno alto, due affiancati */
+.hx-tl2{grid-template-columns:5fr 7fr}.hx-tl2>div{display:grid;grid-template-rows:1fr 1fr;gap:20px;min-width:0}
+.hx-tl2 .mn1.scr{flex:1 0 auto}.hx .hx-tl2 .hx-r{display:grid;grid-template-columns:1fr 1.15fr;gap:24px;padding:32px 32px 0}.hx .hx-tl2 .hx-r .hx-t{padding-bottom:32px}
+.hx .hx-tl2 .hx-r .scr.mn{min-height:0!important;height:100%;padding:16px 20px 12px!important}
+.hx-tl2 .hx-li{padding:13px 0}.hx-tl2 .hx-li:first-child{padding-top:4px}.hx-tl2 .hx-li b{font-size:14.5px}
+.hx .hx-tl2 .mn-c{min-height:0;height:100%}.hx .hx-tl2 .mn-mx{grid-template-columns:36px repeat(4,1fr);gap:6px}.hx .hx-tl2 .mn-mx i{aspect-ratio:auto;height:26px;border-radius:6px}
+@media(max-width:1240px) and (min-width:861px){.hx .hx-26 .fl .mn1,.hx .hx-57 .fl .mn1{display:block!important}.hx .hx-26 .fl .mnf,.hx .hx-57 .fl .mnf{display:none!important}.hx .hx-tl2 .hx-r{padding:24px 24px 0;gap:16px}.hx-tl2 .hx-li b{font-size:13px}.hx-tl2 .hx-chip{font-size:11px;padding:4px 8px}.hx .hx-tl2 .hx-r .scr.mn{padding:14px 14px 10px!important}.hx .hx-tl2 .mn-mx{grid-template-columns:28px repeat(4,minmax(0,1fr))}.hx .hx-tl2 .mn-mh{font-size:9px}.hx .hx-g4 .mn-w,.hx-57 .mn-w{padding:12px}.hx-57 .mn-k{font-size:22px;white-space:nowrap}.hx-57 .mn-l{font-size:10px;letter-spacing:.02em}.hx-57 .mn-rg.sm{width:34px;height:34px}.hx-57 .mn-wr{gap:5px}.hx .hx-g4 .mn-k{font-size:26px;white-space:nowrap}.hx .hx-g4 .mn-l{font-size:10.5px;letter-spacing:.03em}.hx .hx-3 .hx-c.sm{padding:26px 24px}}
+@media(max-width:860px){.hx-26,.hx-57,.hx-57.inv,.hx-tl2{grid-template-columns:minmax(0,1fr);gap:12px}.hx-tl2>div{grid-template-rows:none;gap:12px}.hx-57 .hx-t{min-height:0}.hx-26 .scr.mn,.hx-57 .scr.mn{min-height:0!important}
+.hx .hx-tl2 .hx-r{grid-template-columns:minmax(0,1fr);padding:var(--pd) var(--pd) 0}.hx .hx-tl2 .hx-r .hx-t{padding-bottom:0}.hx .hx-tl2 .hx-r .scr.mn{padding-bottom:20px!important}.hx .hx-3 .hx-c.sm{padding:var(--pd)}
+.hx .hx-uni .hx-3{gap:0!important}.hx .hx-uni{gap:0!important}.hx .hx-uni .hx-3 .hx-c+.hx-c{border-left:0;border-top:1px solid var(--ln)}
+.hx .hx-g4 .mn-g2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.hx .hx-av .mn-c{display:flex}.hx .hx-av .mn-dp{margin:4px 0 0 38px}}
+.hx .hx-57 .mn-mx i{aspect-ratio:auto;height:44px}
+@media(max-width:860px){.hx .hx-tl2 .fl .scr.mn{min-height:0!important}.hx .hx-57 .mn-mx i{height:clamp(28px,7vw,48px)}}

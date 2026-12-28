@@ -4157,13 +4157,24 @@ html body main .slot[data-s=operativo] .alt.on .tm-pan>:last-child:nth-child(odd
 html body main .slot[data-s=intelligence] .alt.on .blk.ma{grid-template-columns:repeat(2,minmax(0,1fr))!important}
 html body main .slot[data-s=intelligence] .alt.on .blk.ma>*{grid-column:auto!important;min-width:0;flex:0 0 calc(50% - 10px)!important;max-width:calc(50% - 10px)!important}
 }
+/* Fabio 28/12 16:24: card di Perché Dmood Intelligence più rapide (prima 1,2 s a cascata, arrivando si vedeva nero) */
+html body main .slot[data-s=perche] .alt.on .pq6>.rv{transition:opacity .45s cubic-bezier(.2,.7,.2,1),transform .45s cubic-bezier(.2,.7,.2,1),filter .45s ease!important}
+html body main .slot[data-s=perche] .alt.on .pq6>.rv:nth-child(1){transition-delay:0s!important}
+html body main .slot[data-s=perche] .alt.on .pq6>.rv:nth-child(2){transition-delay:.04s!important}
+html body main .slot[data-s=perche] .alt.on .pq6>.rv:nth-child(3){transition-delay:.08s!important}
+html body main .slot[data-s=perche] .alt.on .pq6>.rv:nth-child(4){transition-delay:.12s!important}
+html body main .slot[data-s=perche] .alt.on .pq6>.rv:nth-child(5){transition-delay:.16s!important}
+html body main .slot[data-s=perche] .alt.on .pq6>.rv:nth-child(6){transition-delay:.2s!important}
 /* Fabio 28/12 15:12: pulsante Scarica nel Manifesto su telefono, solo il cerchio con la freccia */
 @media(max-width:860px){html body .mf .mf-dl{width:auto!important;padding:5px!important;gap:0!important;background:transparent!important}html body .mf .mf-dl::after{width:34px;height:34px;background:#8EFF01!important;color:#0B0C0D!important}}
 @media (prefers-reduced-motion: reduce){html.fxp .lab.in::before,html.fxp .mngo .fx4d span,html.fxp header.nv.fx30{animation:none}}
 </style><script>(function(){var R=document.documentElement,k='dm-fx';
 function fmt(v,f){var r=String(Math.round(v));return f==='k'?r.replace(/\B(?=(\d{3})+(?!\d))/g,'.'):r}
 document.querySelectorAll('[data-mn]').forEach(function(e){var s=document.createElement('span');s.className='fx4d';fmt(+e.dataset.mn,e.dataset.f).split('').forEach(function(c,i){var d=document.createElement('span');d.textContent=c;d.style.animationDelay=(i*.07)+'s';s.appendChild(d)});e.after(s)});
-R.classList.add('fxp');})();</script><script>(function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+R.classList.add('fxp');
+/* Perché: le card entrano appena la griglia si avvicina allo schermo */
+var pq=document.querySelector('.slot[data-s=perche] .alt.on .pq6');if(pq&&'IntersectionObserver' in window){var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){[].forEach.call(pq.children,function(c){c.classList.add('in')});o.disconnect()}})},{rootMargin:'0px 0px 15% 0px'});o.observe(pq)}
+})();</script><script>(function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if(typeof namespace === "string"){cal.ns[namespace] = cal.ns[namespace] || api;p(cal.ns[namespace], ar);p(cal, ["initNamespace", namespace]);} else p(cal, ar); return;} p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
 try{Cal("init","30min",{origin:"https://cal.com"});Cal.ns["30min"]("ui",{"styles":{"branding":{"brandColor":"#8EFF01"}},"hideEventTypeDetails":false,"layout":"month_view"})}catch(e){}
 (function(){var U='https://cal.com/dmood/30min';function isCta(a){if(!a||a.tagName!=='A')return false;var t=(a.textContent||'').trim().toLowerCase();return /^(parliamone|let.s talk)/.test(t)&&(a.getAttribute('href')==='#'||a.getAttribute('href')===U)}
 function mark(){document.querySelectorAll('a').forEach(function(a){if(isCta(a)){a.href=U;a.target='_blank';a.rel='noopener'}})}
