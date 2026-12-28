@@ -95,7 +95,7 @@ def apply_ap(h):
 # Fabio 28/12 11:35: sezione dopo la hero più sintetica. Descrizione nuova; nei due box solo icona, titolo e tre punti
 # (quadratino lime, filetti grigi tra le righe), titoli e righe allineati tra i due box (subgrid). Etichette e testi discorsivi via.
 B1=('Amplifichiamo le capacità delle persone.',['Semplifichiamo le attività quotidiane','Valorizziamo la conoscenza aziendale','Supportiamo le analisi e le decisioni complesse'])
-B2=('Riduciamo i colli di bottiglia tra i dipartimenti.',['Connettiamo i flussi di lavoro tra dipartimenti','Facilitiamo lo scambio di informazioni e conoscenze','Presidiamo le attività che rischiano di rimanere senza coordinamento'])
+B2=('Connettiamo i flussi di lavoro tra dipartimenti.',['Riduciamo i colli di bottiglia tra i dipartimenti','Facilitiamo lo scambio di informazioni e conoscenze','Presidiamo le attività che rischiano di rimanere senza coordinamento'])
 DS2='Perché il potenziamento delle capacità individuali si traduca in un vantaggio per l’intera organizzazione, interveniamo su due livelli complementari.'
 _ap3=apply_ap
 def apply_ap(h):

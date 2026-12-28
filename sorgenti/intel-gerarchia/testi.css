@@ -1,0 +1,21 @@
+/* scala unica dei testi (Fabio 28/12 17:18): un ruolo, una misura. Desktop poco più piccolo di prima; telefono allineato e non ridotto */
+html{--f-h1:clamp(42px,4.75vw,68px);--f-h2:clamp(30px,3.06vw,44px);--f-h3:22px;--f-lead:18px;--f-p:15px;--f-s:13px;--f-e:12px}
+T main .hero h1.hero-x,T main .hero h1{font-size:var(--f-h1)!important}
+T main .slot .alt.on section h2{font-size:var(--f-h2)!important}
+T main .slot .alt.on section :is(.t3-g h3,.pq-k h3,.fc-c h3,.tm-pan h3,.hx .hx-c .hx-t.hx-t){font-size:var(--f-h3)!important;line-height:1.18!important;letter-spacing:-.03em!important}
+T main .hv-dsw .hv-ds,T main .hv-dsw .hv-ds b{font-size:var(--f-lead)!important}
+T main .slot .alt.on section :is(.t3-g li,.t3-g .kd,.fc-t p,.fm3-n,.fm3-n b,.fm3-n span,.tm-pan p.txt,.hx .m-gr b,.hx .hx-li b,.hx .a-bt span,.hx .a-ls>div,.hx .a-nm,.hx .a1 .mn-q,.hx .a-kp p){font-size:var(--f-p)!important}
+T main .slot .alt.on section :is(.t3-g .kd,.fc-t p,.fm3-n,.tm-pan p.txt){line-height:1.5!important}
+T main .slot .alt.on section .hx .a-tt{font-size:var(--f-lead)!important}
+T main .slot .alt.on section .hx :is(.mn-g2 .mn-l,.mn-g2 .mn-s,.mn-mx .mn-mh,.a-ls span,.a-nm span){font-size:var(--f-s)!important}
+T main .slot .alt.on section .hx .mn-g2 .mn-k{font-size:var(--f-h3)!important}
+T main .slot .alt.on :is(.lab,.cm-lab,.fc-n),T .fz-lb,T main .hv-ey :is(.hr3-ty,.hv-ca){font-size:var(--f-e)!important;letter-spacing:.08em!important}
+T main .slot .btn:not(.nv *),T main .hero .acts .btn{font-size:16px!important}
+T :is(.fr-pay,.fz-v a,.fr-ct a,.fr-ct p,.fz a,.fz p,footer p:not(.fr-pay)){font-size:var(--f-p)!important}
+T main .hero .nv .btn,T :is(.fr-bar,.fr-bar span,.fr-bl a,.fr-bl span){font-size:var(--f-s)!important}
+@media(max-width:700px){html{--f-h3:22px;--f-lead:17px;--f-p:16px;--f-s:14px;--f-e:12px}T main .slot .alt.on section .hx .mn-g2 .mn-k{font-size:26px!important}T main .slot .alt.on section .hx .m-gr b{font-size:15px!important}}
+@media(max-width:380px){html{--f-s:13px}T main .slot .alt.on section .hx .m-gr b{font-size:14px!important}}
+@media(min-width:701px) and (max-width:1240px){T main .slot .alt.on section .hx .mn-g2 .mn-s{font-size:12px!important;letter-spacing:-.045em}}
+@media(max-width:380px){T main .slot .alt.on section .hx .mn-g2 .mn-l{letter-spacing:-.04em!important}}
+@media(max-width:700px){T main .slot .alt.on section .pq-k h3 br{display:none}}
+@media(max-width:380px){T :is(.fr-ct a,.fr-ct p,footer p:not(.fr-pay)){font-size:14.5px!important}}
