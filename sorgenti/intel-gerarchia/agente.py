@@ -100,7 +100,7 @@ K .hx-r.hx-r .hx-li.hx-li{box-sizing:border-box;padding:0 16px!important;border:
 K .mn2 .mn-c{height:100%;min-height:0!important;padding:0;display:block}
 K .mn-mx.mn-mx{height:100%;grid-template-columns:34px repeat(4,minmax(0,1fr))!important;grid-template-rows:14px repeat(4,minmax(0,1fr));gap:8px!important}
 K .mn-mx.mn-mx i{height:100%!important;border-radius:10px!important}K .mn-mx .mn-mh{font-size:12px!important;letter-spacing:0;justify-self:center}K .mn-mx .mn-mh:nth-child(5n+1){justify-self:start}
-@media(max-width:600px){K .mn2 .mn-mx.mn-mx{gap:0!important;grid-template-rows:20px repeat(4,minmax(0,1fr))}K .mn-mx.mn-mx i{width:34px!important;height:34px!important;border-radius:9px!important}}
+@media(max-width:600px){K .mn2 .mn-mx.mn-mx{gap:0!important;grid-template-rows:20px repeat(4,minmax(0,1fr))}K .mn-mx.mn-mx i{width:41px!important;height:41px!important;border-radius:10px!important}}
 /* My Agent nel nuovo formato */
 K .hx-at .a-c.a-c{min-height:0;height:100%}
 K .a1 .a-c{gap:12px}K .a1.a1 .mn-q{font-size:17px!important;padding:13px 18px!important}K .a1 .a-pg{width:88px;padding:9px 9px;border-radius:5px}K .a1 .a-pg i{height:2.5px}K .a1 .a-pg i.h{height:5px}K .a1 .a-nm{font-size:17px}K .a1 .a-nm span{font-size:15px}
