@@ -1,0 +1,11 @@
+/* quarto giro: My Agent più stretto e alto, titolo sopra la schermata */
+.hx .hx-at .scr.mn{flex:1 0 auto;margin:0!important}.hx .hx-at .mn-c{height:100%}.hx .hx-at .mn-dpp{width:150px}
+.hx-tl2.col{grid-template-columns:1fr 1fr}.hx-tl2.col>div{grid-template-rows:repeat(3,1fr)}
+.hx-tl2.due{grid-template-columns:7fr 5fr}.hx .hx-tl2.due .hx-r{grid-template-columns:1fr;gap:20px;padding:28px 28px 0}.hx .hx-tl2.due .hx-r .hx-t{padding-bottom:0}.hx .hx-tl2.due .hx-r .scr.mn{height:auto}
+.hx-tl2.col .hx-r .hx-t{font-size:clamp(18px,1.53vw,22px)}
+@media(max-width:1240px) and (min-width:861px){.hx-tl2.col{grid-template-columns:9fr 11fr}.hx .hx-at .mn-dpp{width:118px}.hx .hx-57 .hx-at .scr.mn,.hx .hx-tl2 .hx-at .scr.mn{min-height:0!important}}
+@media(max-width:860px){.hx-tl2.col,.hx-tl2.due{grid-template-columns:minmax(0,1fr)}.hx-tl2.col>div{grid-template-rows:none}.hx .hx-at .mn-dpp{width:118px}.hx .hx-tl2.due .hx-r{padding:var(--pd) var(--pd) 0}}
+@media(min-width:1241px){.hx .hx-tl2 .hx-at .mn-dpp{width:186px}}
+/* titoli un po' più bold (Fabio 28/12): nomi dei componenti 700, titoli di sezione da 500 a 600 */
+html[data-hx] body .hx .hx-t b,html[data-hx] body .slot[data-s=intelligence] .nl b{font-weight:700!important}
+html[data-hx] body main .slot:is([data-s=intelligence],[data-s=perche],[data-s=adozione],[data-s=operativo],[data-s=chiusura]) h2{font-weight:600!important}

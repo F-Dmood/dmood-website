@@ -202,4 +202,6 @@ def apply_co(h):
     return h.replace('</body>','<style>.fw.dz-out{opacity:.4!important}.fw{transition:opacity .45s ease!important}.scr.acx.out,.scr.agx.out{opacity:.4!important}.scr.acx,.scr.agx{transition:opacity .45s ease!important}html.bxS body main .slot[data-s=intelligence] .alt.on .blk.ma>article.cd{border:1px solid rgba(238,239,235,.1)!important}</style></body>',1)
 _co12=apply_co
 def apply_co(h):
-    h=_co12(h);F={};exec(open('/mnt/project-files/sito-ai-first/giro2/effetti4.py').read(),F);return F['apply_fx'](h)
+    h=_co12(h);F={};exec(open('/mnt/project-files/sito-ai-first/giro2/effetti4.py').read(),F);h=F['apply_fx'](h)
+    # Fabio 28/12 16:37: nuova sezione Dmood Intelligence (gerarchia, AI Module proposta 5), dopo effetti4
+    import sys as _s;_s.path.insert(0,'/mnt/project-files/sito-ai-first/intel-gerarchia/approvata');import importlib as _il,sezione as _sz;_il.reload(_sz);return _sz.apply_gerarchia(h)
