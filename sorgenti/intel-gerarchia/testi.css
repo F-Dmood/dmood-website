@@ -24,6 +24,8 @@ T main .hero .nv .btn,T :is(.fr-bar,.fr-bar span,.fr-bl a,.fr-bl span){font-size
 @media(min-width:1101px) and (max-width:1170px),(min-width:701px) and (max-width:780px){T main .slot .alt.on section .hx .mn-g2 .mn-s{font-size:10.5px!important}}
 /* Perché Dmood Intelligence: titoli dei box un po' più piccoli (Fabio 28/12 17:28) */
 T main .slot[data-s=perche] .alt.on section.pq .pq-k.pq-k h3{font-size:20px!important}
+@media(max-width:700px){T main .slot .alt.on section .hx.hx .scr.scr :is(.mn-q,.a-nm b,.a-nm span,.m-gr b,.hx-li b,.mn-mh,.mn-l,.mn-s,.a-nm):not(.mn-k){font-size:var(--f-in,15px)!important}T main .slot .alt.on section .hx.hx .scr.scr :is(.m-gr b,.mn-l,.mn-mh){letter-spacing:-.025em!important}T main .slot .alt.on section .hx.hx .m-gr.m-gr>div{padding-left:11px!important;padding-right:6px!important}T main .slot .alt.on section .hx.hx .mn-g2.mn-g2 .mn-w{padding-left:11px!important;padding-right:8px!important}T main .slot .alt.on section .hx.hx .mn-g2 .mn-l{margin-right:-6px!important}}
+@media(max-width:376px){html{--f-in:14px}T main .slot .alt.on section .hx.hx .scr.scr :is(.m-gr b,.mn-l){letter-spacing:-.035em!important}}
 /* footer su telefono: solo email e indirizzo, divisi dalla linea (Fabio 28/12 17:29) */
 @media(max-width:860px){T main .slot[data-s=footer] footer .fr-g>div:not(.fr-b){display:block!important}T main .slot[data-s=footer] footer .fr-g>div:has(>nav.fz-v){display:none!important}T main .slot[data-s=footer] footer .fr-g .fz-lb{display:none!important}}
 /* Formazione su telefono: la card lascia vedere l'inizio della successiva (Fabio 28/12 17:32). Era larga 82vw, che con l'ingrandimento 1.15 diventava 94% dello schermo */

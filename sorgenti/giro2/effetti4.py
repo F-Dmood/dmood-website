@@ -59,7 +59,7 @@ html body footer .fr-g>div:not(.fr-b){grid-template-columns:1fr!important}
 /* Fabio 28/12 17:32: card della formazione su telefono allineate a sinistra, con un pezzo della successiva visibile */
 html body .fc-tr>.fc-c{flex:0 0 84%!important;width:84%!important;max-width:none!important}
 /* Fabio 28/12 17:41: titoli di sezione su telefono a tutta larghezza (niente bilanciamento né a capo forzati) e poco più grandi */
-html:root:root:root body:not(#_):not(#__) main .slot .alt.on section h2,html:root body main h2{text-wrap:wrap!important;max-width:none!important;font-size:30px!important}
+html:root:root:root body:not(#_):not(#__) main .slot .alt.on section h2,html:root body main h2{text-wrap:wrap!important;max-width:none!important;font-size:29px!important}
 html:root body main h2 br{display:none!important}}
 /* Fabio 28/12 15:12: pulsante Scarica nel Manifesto su telefono, solo il cerchio con la freccia */
 @media(max-width:860px){html body .mf .mf-dl{width:auto!important;padding:5px!important;gap:0!important;background:transparent!important}html body .mf .mf-dl::after{width:34px;height:34px;background:#8EFF01!important;color:#0B0C0D!important}}

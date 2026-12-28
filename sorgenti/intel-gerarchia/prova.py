@@ -54,9 +54,9 @@ Z.cx-m span:nth-child(5n+1){justify-self:start}
 Z.cx-m i{width:16px;height:16px;border-radius:50%;background:var(--c3)}Z.cx-m i.on{background:#8EFF01}Z.cx-m i.x{background:none}
 Z.cx .cx-k{font-size:28px!important;letter-spacing:-.03em!important}
 Z.cx .cx-s{display:flex;gap:3px;height:8px;margin-bottom:8px}Z.cx .cx-s i{border-radius:3px;background:#8EFF01}Z.cx .cx-s i+i{background:#A9ADA4}Z.cx .cx-s i+i+i{background:#6C7076}
-@media(max-width:700px){Z.cx b{font-size:16px}Z.cx :is(span,small){font-size:14px}Z.cx-4 b{font-size:14.5px;letter-spacing:-.03em}Z.cx-4>.cx-b{padding:12px}Z.cx .cx-c b{font-size:14px}Z.cx .cx-r>span{font-size:16px}Z.cx li span{font-size:16px}}
+@media(max-width:700px){Z.cx :is(b,span,small):not(.cx-k),Z.cx-2>.cx-b>b:not(.cx-k),Z.cx .cx-r>span,Z.cx .cx-r>span+b,Z.cx li span,Z.cx .cx-h,Z.cx .cx-c b{font-size:var(--f-in,15px)!important}Z.cx-4 b{letter-spacing:-.03em}Z.cx-4>.cx-b{padding:12px}}
 @media(max-width:700px){Z.cx-3 .cx-r{padding:0 16px;gap:8px}}
-@media(max-width:380px){Z.cx-4 b{font-size:13.5px;letter-spacing:-.035em}Z.cx-4>.cx-b{padding:11px 10px}}
+@media(max-width:376px){Z.cx-4 b{letter-spacing:-.035em}Z.cx-4>.cx-b{padding:11px 10px}}
 @media(min-width:701px) and (max-width:1200px){Z.cx-4 b{font-size:13.5px;letter-spacing:-.02em}Z.cx-4>.cx-b{padding:12px}}
 '''.replace('Z.','Z .').replace('Z .scr.cx','Z.scr.cx').replace('Z ','Z').replace('Z',Z)
 bt=lambda k,S:''.join(f'<button type="button" data-{k}="{n}" title="{t}">{n or "Attuale"}</button>' for n,t in enumerate(['Come sul sito']+[t for t,_ in S]))
