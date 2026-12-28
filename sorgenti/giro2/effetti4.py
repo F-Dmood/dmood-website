@@ -48,6 +48,8 @@ html body main .slot[id]{scroll-margin-top:0}
 @media(max-width:860px){html body .slot[data-s=footer] .alt.on footer div:has(>nav.fz-v){display:none!important}}
 /* Fabio 28/12 16:35: logo Dan John più piccolo (scritta lunga, sembrava più grande degli altri) */
 html body img[src$="danjohn.png"]{height:20px!important;width:auto!important}
+/* Fabio 28/12 16:47: su telefono (Duo chiuso) testi e spazi più grandi, in proporzione */
+@media (max-width:600px){html body{zoom:1.1}}
 /* Fabio 28/12 15:12: pulsante Scarica nel Manifesto su telefono, solo il cerchio con la freccia */
 @media(max-width:860px){html body .mf .mf-dl{width:auto!important;padding:5px!important;gap:0!important;background:transparent!important}html body .mf .mf-dl::after{width:34px;height:34px;background:#8EFF01!important;color:#0B0C0D!important}}
 @media (prefers-reduced-motion: reduce){html.fxp .lab.in::before,html.fxp .mngo .fx4d span,html.fxp header.nv.fx30{animation:none}}

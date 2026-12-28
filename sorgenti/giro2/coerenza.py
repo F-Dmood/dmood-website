@@ -204,4 +204,4 @@ _co12=apply_co
 def apply_co(h):
     h=_co12(h);F={};exec(open('/mnt/project-files/sito-ai-first/giro2/effetti4.py').read(),F);h=F['apply_fx'](h)
     # Fabio 28/12 16:37: nuova sezione Dmood Intelligence (gerarchia, AI Module proposta 5), dopo effetti4
-    import sys as _s;_s.path.insert(0,'/mnt/project-files/sito-ai-first/intel-gerarchia/approvata');import importlib as _il,sezione as _sz;_il.reload(_sz);return _sz.apply_gerarchia(h)
+    import sys as _s;_s.path.insert(0,'/mnt/project-files/sito-ai-first/intel-gerarchia/approvata');import importlib as _il,sezione as _sz;_il.reload(_sz);h=_sz.apply_gerarchia(h);return h.replace('user-scalable=no"','user-scalable=no,shrink-to-fit=no"')
