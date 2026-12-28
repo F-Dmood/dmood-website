@@ -13,9 +13,16 @@ T main .slot .alt.on :is(.lab,.cm-lab,.fc-n),T .fz-lb,T main .hv-ey :is(.hr3-ty,
 T main .slot .btn:not(.nv *),T main .hero .acts .btn{font-size:16px!important}
 T :is(.fr-pay,.fz-v a,.fr-ct a,.fr-ct p,.fz a,.fz p,footer p:not(.fr-pay)){font-size:var(--f-p)!important}
 T main .hero .nv .btn,T :is(.fr-bar,.fr-bar span,.fr-bl a,.fr-bl span){font-size:var(--f-s)!important}
-@media(max-width:700px){html{--f-h3:22px;--f-lead:17px;--f-p:16px;--f-s:14px;--f-e:12px}T main .slot .alt.on section .hx .mn-g2 .mn-k{font-size:26px!important}T main .slot .alt.on section .hx .m-gr b{font-size:15px!important}}
-@media(max-width:380px){html{--f-s:13px}T main .slot .alt.on section .hx .m-gr b{font-size:14px!important}}
+@media(max-width:700px){html{--f-h3:22px;--f-lead:17px;--f-p:16px;--f-s:14px;--f-e:12px}T main .slot .alt.on section .hx .mn-g2 .mn-k{font-size:26px!important}T main .slot .alt.on section .hx.hx .m-gr.m-gr b{font-size:14.5px!important}}
+@media(max-width:380px){html{--f-s:13px}T main .slot .alt.on section .hx.hx .m-gr.m-gr b{font-size:14px!important}}
 @media(min-width:701px) and (max-width:1240px){T main .slot .alt.on section .hx .mn-g2 .mn-s{font-size:12px!important;letter-spacing:-.045em}}
 @media(max-width:380px){T main .slot .alt.on section .hx .mn-g2 .mn-l{letter-spacing:-.04em!important}}
 @media(max-width:700px){T main .slot .alt.on section .pq-k h3 br{display:none}}
 @media(max-width:380px){T :is(.fr-ct a,.fr-ct p,footer p:not(.fr-pay)){font-size:14.5px!important}}
+@media(max-width:480px){T main .slot .alt.on section .hx.hx .m-gr.m-gr b{font-size:14.5px!important;letter-spacing:-.045em}}
+@media(max-width:380px){T main .slot .alt.on section .hx.hx .m-gr.m-gr b{font-size:13px!important}}
+@media(min-width:1101px) and (max-width:1170px),(min-width:701px) and (max-width:780px){T main .slot .alt.on section .hx .mn-g2 .mn-s{font-size:10.5px!important}}
+/* Perché Dmood Intelligence: titoli dei box un po' più piccoli (Fabio 28/12 17:28) */
+T main .slot[data-s=perche] .alt.on section.pq .pq-k.pq-k h3{font-size:20px!important}
+/* footer su telefono: solo email e indirizzo, divisi dalla linea (Fabio 28/12 17:29) */
+@media(max-width:860px){T main .slot[data-s=footer] footer .fr-g>div:not(.fr-b){display:block!important}T main .slot[data-s=footer] footer .fr-g>div:has(>nav.fz-v){display:none!important}T main .slot[data-s=footer] footer .fr-g .fz-lb{display:none!important}}
