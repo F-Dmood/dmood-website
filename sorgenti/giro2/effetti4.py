@@ -59,8 +59,20 @@ html body footer .fr-g>div:not(.fr-b){grid-template-columns:1fr!important}
 /* Fabio 28/12 17:32: card della formazione su telefono allineate a sinistra, con un pezzo della successiva visibile */
 html body .fc-tr>.fc-c{flex:0 0 84%!important;width:84%!important;max-width:none!important}
 /* Fabio 28/12 17:41: titoli di sezione su telefono a tutta larghezza (niente bilanciamento né a capo forzati) e poco più grandi */
-html:root:root:root body:not(#_):not(#__) main .slot .alt.on section h2,html:root body main h2{text-wrap:wrap!important;max-width:none!important;font-size:28px!important}
-html:root body main h2 br{display:none!important}}
+html:root:root:root body:not(#_):not(#__) main .slot .alt.on section h2,html:root body main h2{text-wrap:wrap!important;max-width:none!important;font-size:26px!important}
+html:root body main h2 br{display:none!important}
+/* Fabio 28/12 18:44: su telefono anche hero e titoli dei box a tutta larghezza */
+html:root body main h1 .ln,html:root body main h1 .ln>span{display:inline!important}
+html:root body main h1 .ln+.ln::before{content:' '}
+html:root body main .hv-ds,html:root body main .hv-ds *{text-wrap:wrap!important}
+html:root body main .hv-ds br{display:none!important}
+html:root body main h1,html:root body main h3,html:root body main .hx-t{text-wrap:wrap!important;max-width:none!important}
+html:root body main h1 br,html:root body main h3 br{display:none!important}
+/* Fabio 28/12 18:50: box del Perché su telefono a 18, sono stretti (icona e +) e andavano su tre righe */
+html:root:root:root:root:root body:not(#_):not(#__):not(#___):not(#____) main .slot[data-s=perche] h3{font-size:18px!important}
+/* Fabio 28/12 18:39: su telefono hero 36, sezioni 26, titoli dei box 20 */
+html:root:root:root:root body:not(#_):not(#__):not(#___) main .slot h1,html:root:root:root:root body:not(#_):not(#__):not(#___) main .slot h1 *{font-size:36px!important}
+html:root:root:root:root body:not(#_):not(#__):not(#___) main .slot h3,html:root:root:root:root body:not(#_):not(#__):not(#___) main .slot .hx-t,html:root:root:root:root body:not(#_):not(#__):not(#___) main .slot .hx-t b{font-size:20px!important}}
 /* Fabio 28/12 15:12: pulsante Scarica nel Manifesto su telefono, solo il cerchio con la freccia */
 @media(max-width:860px){html body .mf .mf-dl{width:auto!important;padding:5px!important;gap:0!important;background:transparent!important}html body .mf .mf-dl::after{width:34px;height:34px;background:#8EFF01!important;color:#0B0C0D!important}}
 @media (prefers-reduced-motion: reduce){html.fxp .lab.in::before,html.fxp .mngo .fx4d span,html.fxp header.nv.fx30{animation:none}}

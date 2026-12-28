@@ -206,7 +206,8 @@ def apply_co(h):
     # Fabio 28/12 16:37: nuova sezione Dmood Intelligence (gerarchia, AI Module proposta 5), dopo effetti4
     import sys as _s;_s.path.insert(0,'/mnt/project-files/sito-ai-first/intel-gerarchia/approvata');import importlib as _il,sezione as _sz;_il.reload(_sz);h=_sz.apply_gerarchia(h)
     # Fabio 28/12 17:05: via le descrizioni sotto i titoli di sezione (testi salvati in descrizioni.py, rimetti(h) li ripristina)
-    import descrizioni as _ds;_il.reload(_ds);h=_ds.togli(h)
+    # Fabio 28/12 18:53: pubblicare CON le descrizioni (togli disattivato)
+    pass
     # Fabio 28/12 17:33: My Agent 1, griglia nuova, scala testi (intel-gerarchia/approvata/griglia.py)
     import griglia as _gr;_il.reload(_gr);h=_gr.apply_griglia(h)
     # spazio prima dei <br> nei titoli h2, così su telefono (br nascosti) le parole restano separate

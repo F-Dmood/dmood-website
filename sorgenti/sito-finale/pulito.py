@@ -29,5 +29,9 @@ PZ='pz2 pz3 pz4 pz5 pz6 pz8 pz9 pz11 pz17 pz19'
 h=h.replace('<html lang="it">','<html lang="it" class="nr tw3 '+PZ+'">',1)
 h=h.replace('<head><meta charset="utf-8">','<head><meta charset="utf-8"><script>try{localStorage.setItem("sf-tema",JSON.stringify({c:"nr",d:0,t:3,i:11}))}catch(e){}</script>',1)
 h=h.replace('</body>','<script>(function(){var c="nr tw3 '+PZ+'".split(" ");function f(){c.forEach(function(x){document.documentElement.classList.add(x)})}f();addEventListener("load",f);setTimeout(f,800);setTimeout(f,2500)})();</script></body>',1)
+# nome della pagina e anteprima di condivisione (Fabio 28/12 18:21: descrizione «Dmood AI Business Engineering»)
+import re as _re
+TIT='Dmood · Il modello AI First';DES='Dmood AI Business Engineering'
+h=_re.sub(r'<title>[^<]*</title>','<title>'+TIT+'</title><meta name="description" content="'+DES+'"><meta property="og:type" content="website"><meta property="og:title" content="'+TIT+'"><meta property="og:description" content="'+DES+'"><meta property="og:site_name" content="Dmood"><meta name="twitter:card" content="summary">',h,count=1)
 open(os.path.join(D,'..','sito-pulito','index.html'),'w').write(h)
 print('pulito',len(h.encode()))
