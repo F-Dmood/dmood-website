@@ -51,3 +51,10 @@ html body main .slot[data-s=hero] h1 em.lime,html body main .slot[data-s=hero] h
 .hx .pari .hx-at .mn-dp{align-items:center;gap:12px;margin-top:0}.hx .pari .hx-at .mn-dpp{width:46px!important;padding:6px 5px;gap:2.5px;border-radius:4px}.hx .pari .hx-at .mn-dpp i{height:2px}.hx .pari .hx-at .mn-dpp i.h{height:3px;margin-bottom:1px}.hx .pari .hx-at .mn-dpp i.t{height:2px;margin-top:1px}
 .hx .pari .hx-at .mn-dph{display:grid;grid-template-columns:auto auto;align-items:center;justify-content:start;gap:3px 8px}.hx .pari .hx-at .mn-dph .mn-g{grid-column:1/-1}}
 @media(max-width:860px){.hx .pari .hx-at .mn-dpp i:nth-child(n+10){display:none}.hx .pari .hx-at .mn-dpp{width:40px!important}}
+/* titoli ancora un po' più bold (Fabio 28/12, seconda richiesta) */
+html[data-hx] body .hx .hx-t b,html[data-hx] body .slot[data-s=intelligence] .nl b{font-weight:780!important}
+html[data-hx] body main .slot:not([data-s=hero]) .alt.on h2{font-weight:680!important}
+html[data-hx] body main .slot:not([data-s=hero]) .alt.on h3{font-weight:640!important}
+html[data-hx] body main .slot[data-s=hero] h1{font-weight:600!important}
+/* footer su telefono senza «Esplora» */
+@media(max-width:860px){html body footer div:has(>nav.fz-v){display:none!important}}

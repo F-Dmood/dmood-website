@@ -101,6 +101,7 @@ sec=sec[:a]+HX+sec[a:]
 h=h[:i]+sec+h[j:]
 q='#mb,.mqs-tab,.mqs-menu,.mqs-m,[class^="mqs-"],#sb';assert q in h
 h=h.replace(q,'#mb,#sb',1)   # nella prova resta il selettore dispositivi
+assert 'Hanken+Grotesk:wght@400..700' in h;h=h.replace('Hanken+Grotesk:wght@400..700','Hanken+Grotesk:wght@400..800')
 k=h.rindex('</body>');h=h[:k]+'<style>'+CSS+'</style>'+BAR+'<script>'+JS+'</script>'+h[k:]
 h=re.sub(r'<title>.*?</title>','<title>Dmood · Gerarchia di Dmood Intelligence</title><meta name="claude:search" content="Prova del sito Dmood con sei contenuti per AI Module nella sezione Dmood Intelligence, da confrontare con quella attuale dalla barra in basso. Mostra My Agent che utilizza AI Module, AI Flow e AI Connect, con AI Governance che ne governa l’utilizzo. Pagina scura, nero e lime.">',h,count=1,flags=re.S)
 (OUT/'index.html').write_text(h)
