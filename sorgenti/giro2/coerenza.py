@@ -208,4 +208,6 @@ def apply_co(h):
     # Fabio 28/12 17:05: via le descrizioni sotto i titoli di sezione (testi salvati in descrizioni.py, rimetti(h) li ripristina)
     import descrizioni as _ds;_il.reload(_ds);h=_ds.togli(h)
     # Fabio 28/12 17:33: My Agent 1, griglia nuova, scala testi (intel-gerarchia/approvata/griglia.py)
-    import griglia as _gr;_il.reload(_gr);h=_gr.apply_griglia(h);return h.replace('user-scalable=no"','user-scalable=no,shrink-to-fit=no"')
+    import griglia as _gr;_il.reload(_gr);h=_gr.apply_griglia(h)
+    # spazio prima dei <br> nei titoli h2, così su telefono (br nascosti) le parole restano separate
+    import re as _re;h=_re.sub(r'<h2([^>]*)>(.*?)</h2>',lambda m:'<h2'+m.group(1)+'>'+_re.sub(r'(?<=\S)<br\s*/?>',' <br>',m.group(2))+'</h2>',h,flags=_re.S);return h.replace('user-scalable=no"','user-scalable=no,shrink-to-fit=no"')

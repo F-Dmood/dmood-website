@@ -1,7 +1,7 @@
 # Prova (Fabio 28/12 16:49): My Agent più minimale, sei contenuti alternativi per lo schermo. Parte dal sito attuale. Uso: python3 agente.py <cartella di uscita>
 import re,sys,shutil,pathlib
 QUI=pathlib.Path(__file__).parent;SRC=QUI.parent/'sito-pulito';OUT=pathlib.Path(sys.argv[1]);OUT.mkdir(parents=True,exist_ok=True)
-b=(QUI/'approvata/build.py').read_text();h=(SRC/'index.html').read_text()
+b=(QUI/'approvata/build.py').read_text();h=(QUI/'base-prova.html').read_text()
 # il sito è senza descrizioni: qui si rimettono, e l'interruttore della barra le mostra o le nasconde
 sys.path.insert(0,str(QUI/'approvata'));import descrizioni;h=descrizioni.rimetti(h)
 # Fabio 28/12 17:24: titolo e primo punto invertiti nella seconda card di «Cos'è il modello AI First?»
