@@ -1,7 +1,7 @@
 # Sezione Dmood Intelligence approvata da Fabio (28/12 16:37, «ok pubblica questo»): My Agent, AI Module, AI Flow, AI Connect, AI Governance.
-# Uso: from sezione import apply_gerarchia; h=apply_gerarchia(h)  (come ultimo passo, dopo effetti4). Prende da build.py la proposta 5 e i CSS che le servono.
+# Uso: from sezione import apply_gerarchia; h=apply_gerarchia(h)  (come ultimo passo, dopo effetti4). Prende da build.py la proposta 1 (Fabio 28/12 16:43) e i CSS che le servono.
 import re,pathlib
-QUI=pathlib.Path(__file__).parent;PROPOSTA=5
+QUI=pathlib.Path(__file__).parent;PROPOSTA=1
 def _regole(css):
     css=re.sub(r'/\*.*?\*/','',css,flags=re.S);out=[];i=0
     while i<len(css):

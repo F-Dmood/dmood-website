@@ -61,3 +61,6 @@ html[data-hx] body main .slot[data-s=hero] h1{font-weight:600!important}
 /* tutti i componenti sullo sfondo scuro di AI Governance; solo gli schermi interni hanno un fondo diverso (Fabio 28/12) */
 .hx.hx .hx-c{background:transparent;border-color:var(--ln2)}
 /* logo Dan John: la misura sta nel sito (giro2/effetti4.py, 20px) */
+/* componenti in grigio scuro, contenuto interno nero (Fabio 28/12 16:43) */
+html[data-hx] body .hx.hx .hx-c{background:#121314;border-color:rgba(238,239,235,.1)}
+html[data-hx] body main .slot[data-s=intelligence] section.ic4s.pal .hx.hx .hx-c .scr.mn{background:#000!important}
