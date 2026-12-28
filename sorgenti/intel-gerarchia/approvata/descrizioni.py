@@ -12,6 +12,8 @@ TESTI=[
 ('Formazione e adozione','Progettiamo percorsi di formazione sull’AI per ogni ruolo.',S('Partiamo dai processi e dalle esigenze dell’organizzazione, combinando formazione e affiancamento sul campo per accompagnare le persone nel cambiamento.')),
 ('Supporto operativo','Un team dedicato all’evoluzione del modello AI First.',S('Affianchiamo l’organizzazione nel tempo, garantendo continuità operativa, aggiornamento tecnologico e sviluppo di nuove applicazioni, per estendere progressivamente i benefici dell’AI.')),
 ]
+# titoli cambiati dopo (Fabio 28/12 18:06): valgono sia il vecchio sia il nuovo
+ALIAS={'Per ampliare le capacità dell’organizzazione mantenendo il controllo su dati, processi e costi.':'Per ampliare le capacità mantenendo il controllo su dati, processi e costi.'}
 SPAZI='<style id="no-descr">html body main :is(.t3 .t3-g,.slot[data-s=intelligence] .lab.blk.ccl,.slot[data-s=perche] .g.p3.blk,.slot[data-s=adozione] .fc,.slot[data-s=operativo] .tm-pan.blk){margin-top:clamp(40px,4.4vw,64px)!important}</style>'
 _D=re.compile(r'\s*(?:<p class="t3-d[^"]*">.*?</p>|<div class="c-side[^"]*">.*?</div>|<p class="txt pq-tx[^"]*">.*?</p>)',re.S)
 _n=lambda t:re.sub(r'\s+',' ',re.sub(r'<[^>]+>','',t).replace('&nbsp;',' ').replace('\xa0',' ').replace("'",'’')).strip()
@@ -19,7 +21,7 @@ def _cambia(h,metti):
     visti=set();out=[];k=0
     for m in re.finditer(r'<h2[^>]*>.*?</h2>',h,re.S):
         for i,(_,t,d) in enumerate(TESTI):
-            if _n(m.group(0))==_n(t):
+            if _n(m.group(0)) in (_n(t),_n(ALIAS.get(t,t))):
                 visti.add(i);q=_D.match(h,m.end());out.append(h[k:m.end()]+(d if metti else ''));k=q.end() if q else m.end()
     mancano=[TESTI[i][0] for i in range(len(TESTI)) if i not in visti]
     if mancano:raise SystemExit('descrizioni.py: titoli non trovati: '+', '.join(mancano))

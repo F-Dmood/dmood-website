@@ -1,3 +1,4 @@
+# titolo Perché precedente (fino al 28/12 18:06): «Per ampliare le capacità dell’organizzazione mantenendo il controllo su dati, processi e costi.»
 # Fabio 28/12 09:38: «Cos'è il modello AI First» + «Come operiamo» unite in «Il nostro approccio», Dmood soggetto. Testi suoi.
 # 4 prove (alt 31-34 di chisiamo): 1-2 con accordion dei principi, 3-4 senza. Classi ap-*.
 import re,json
@@ -126,7 +127,7 @@ html body .t3.t29 .t3-b+.t3-b{border-top:0!important;padding-top:0!important;mar
 '''
 # Fabio 28/12 11:42 (commenti sull'artifact): due titoli nuovi per «Perché Dmood Intelligence?». Alt 1 = primo, alt 2 = secondo (copia con il solo titolo cambiato).
 PT0='Per trasformare le potenzialità dell’AI in capacità aziendali sicure e governate.'
-PT=['Per ampliare le capacità dell’organizzazione mantenendo il controllo su dati, processi e costi.','Per costruire un patrimonio<br class="ap-dbr"> tecnologico sicuro,<br class="ap-dbr"> integrato e indipendente.']
+PT=['Per ampliare le capacità mantenendo il controllo su dati, processi e costi.','Per costruire un patrimonio<br class="ap-dbr"> tecnologico sicuro,<br class="ap-dbr"> integrato e indipendente.']
 _ap4=apply_ap
 def apply_ap(h):
     h=_ap4(h)
