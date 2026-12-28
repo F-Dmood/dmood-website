@@ -1,0 +1,9 @@
+@media (max-width:600px){
+html:root:root:root body:not(#_):not(#__) main .slot h1,html:root:root:root body:not(#_):not(#__) main .slot h1 *{font-size:40px!important;line-height:1.04!important}
+html:root:root:root body:not(#_):not(#__) main .slot .alt.on section h2,html:root:root:root body:not(#_):not(#__) main .slot h2 *{font-size:30px!important;line-height:1.1!important}
+html:root:root:root body:not(#_):not(#__) main .slot h3,html:root:root:root body:not(#_):not(#__) main .slot .hx-t,html:root:root:root body:not(#_):not(#__) main .slot .hx-t b{font-size:20px!important;line-height:1.22!important}
+html:root:root:root body:not(#_):not(#__) main .slot .hx-t{font-weight:500!important}
+html:root:root:root body:not(#_):not(#__) main .slot p:not(.lab):not(.cm-lab):not(.hx-t):not(.mn-l),html:root:root:root body:not(#_):not(#__) main .slot li,html:root:root:root body:not(#_):not(#__) main .slot .hv-ds,html:root:root:root body:not(#_):not(#__) main .slot .hv-ds *{font-size:16px!important;line-height:1.5!important}
+html:root:root:root body:not(#_):not(#__) main .slot .scr *{font-size:13px!important;line-height:1.3!important}
+html:root:root:root body:not(#_):not(#__) main .slot .scr .mn-k,html:root:root:root body:not(#_):not(#__) main .slot .scr .mn-k *{font-size:22px!important;line-height:1!important}
+}
