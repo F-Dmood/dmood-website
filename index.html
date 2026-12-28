@@ -4147,6 +4147,16 @@ html body main .slot[data-s=intelligence] .ma .cd,html body main .slot[data-s=in
 html body main .slot[data-s=intelligence] .alt.on .blk.ma>article.cd.rv.in{opacity:1!important}
 html body .mn .mn-in{opacity:1!important;transform:translateY(6px);transition:transform .5s cubic-bezier(.2,.7,.1,1) var(--d,.1s)!important}
 html body .mn .mngo .mn-in{transform:none}
+/* Fabio 28/12 15:39: iPhone Duo. Aperto in verticale (626pt, piega al centro): box a due colonne con lo spazio tra le colonne sulla piega. Intelligence resta a una colonna (schermi troppo stretti a due). Aperto in orizzontale (890pt): Intelligence a 2x2 uguali */
+@media (min-width:600px) and (max-width:860px){
+html body main .slot .alt.on .t3-g.t3-2,html body main .slot .alt.on .t3-g.t3-4,html body main .slot[data-s=perche] .alt.on .pq6,html body main .slot[data-s=operativo] .alt.on .tm-pan{grid-template-columns:repeat(2,minmax(0,1fr))!important;column-gap:24px!important;row-gap:24px!important}
+html body main .slot[data-s=perche] .alt.on .pq6>*{grid-column:auto!important;min-width:0}
+html body main .slot[data-s=operativo] .alt.on .tm-pan>:last-child:nth-child(odd){grid-column:1/-1!important}
+}
+@media (min-width:861px) and (max-width:1024px){
+html body main .slot[data-s=intelligence] .alt.on .blk.ma{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+html body main .slot[data-s=intelligence] .alt.on .blk.ma>*{grid-column:auto!important;min-width:0;flex:0 0 calc(50% - 10px)!important;max-width:calc(50% - 10px)!important}
+}
 /* Fabio 28/12 15:12: pulsante Scarica nel Manifesto su telefono, solo il cerchio con la freccia */
 @media(max-width:860px){html body .mf .mf-dl{width:auto!important;padding:5px!important;gap:0!important;background:transparent!important}html body .mf .mf-dl::after{width:34px;height:34px;background:#8EFF01!important;color:#0B0C0D!important}}
 @media (prefers-reduced-motion: reduce){html.fxp .lab.in::before,html.fxp .mngo .fx4d span,html.fxp header.nv.fx30{animation:none}}
