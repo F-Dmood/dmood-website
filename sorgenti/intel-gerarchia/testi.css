@@ -26,3 +26,5 @@ T main .hero .nv .btn,T :is(.fr-bar,.fr-bar span,.fr-bl a,.fr-bl span){font-size
 T main .slot[data-s=perche] .alt.on section.pq .pq-k.pq-k h3{font-size:20px!important}
 /* footer su telefono: solo email e indirizzo, divisi dalla linea (Fabio 28/12 17:29) */
 @media(max-width:860px){T main .slot[data-s=footer] footer .fr-g>div:not(.fr-b){display:block!important}T main .slot[data-s=footer] footer .fr-g>div:has(>nav.fz-v){display:none!important}T main .slot[data-s=footer] footer .fr-g .fz-lb{display:none!important}}
+/* Formazione su telefono: la card lascia vedere l'inizio della successiva (Fabio 28/12 17:32). Era larga 82vw, che con l'ingrandimento 1.15 diventava 94% dello schermo */
+@media(max-width:600px){T main .slot[data-s=adozione] .fc-tr .fc-c{flex:0 0 88%!important;box-sizing:border-box}}
