@@ -207,7 +207,7 @@ def apply_co(h):
     import sys as _s;_s.path.insert(0,'/mnt/project-files/sito-ai-first/intel-gerarchia/approvata');import importlib as _il,sezione as _sz;_il.reload(_sz);h=_sz.apply_gerarchia(h)
     # Fabio 28/12 17:05: via le descrizioni sotto i titoli di sezione (testi salvati in descrizioni.py, rimetti(h) li ripristina)
     # Fabio 28/12 19:14: di nuovo SENZA descrizioni
-    import descrizioni as _de;_il.reload(_de);h=_de.togli(h)
+    import descrizioni as _de;_il.reload(_de);pass  # descrizioni di nuovo visibili (Fabio 29/12 12:47: testi lunghi su desktop e telefono); per toglierle: h=_de.togli(h)
     # Fabio 28/12 17:33: My Agent 1, griglia nuova, scala testi (intel-gerarchia/approvata/griglia.py)
     import griglia as _gr;_il.reload(_gr);h=_gr.apply_griglia(h)
     # Fabio 28/12 19:20: interni scelti 1-6-10-2-1 (intel-gerarchia/approvata/scelta.py), in shadow DOM
