@@ -5,7 +5,7 @@ P=lambda t:f'<p class="t3-d">{t}</p>'
 S=lambda t:f'<div class="c-side rv"><p class="txt">{t}</p></div>'
 # (sezione, titolo, descrizione completa di marcatura)
 TESTI=[
-('Cos’è il modello AI First?','Il modello con cui rendiamo l’AI parte integrante del lavoro di tutti i giorni.',P('Perché il potenziamento delle capacità individuali si traduca in un vantaggio per l’intera organizzazione, interveniamo su due livelli complementari.')),
+('Cos’è il modello AI First?','Il modello con cui rendiamo l’AI parte del lavoro di tutti i giorni.',P('Perché il potenziamento delle capacità individuali si traduca in un vantaggio per l’intera organizzazione, interveniamo su due livelli complementari.')),
 ('Come operiamo','Progettiamo l’adozione, non solo la tecnologia.',P('Rendere un’organizzazione AI First significa progettare l’adozione intorno alle persone, garantire il controllo della tecnologia e creare le condizioni per un’evoluzione continua.')),
 ('Dmood Intelligence','Installiamo l’infrastruttura che connette persone, conoscenza e processi.',S('Una tecnologia in continua evoluzione che estende le capacità dell’AI oltre il singolo utente, integrandole nei sistemi e nel modello operativo.')),
 ('Perché Dmood Intelligence?','Per ampliare le capacità dell’organizzazione mantenendo il controllo su dati, processi e costi.','<p class="txt pq-tx">La conoscenza, le integrazioni e le logiche operative diventano un patrimonio dell’organizzazione, indipendentemente dai modelli AI utilizzati.</p>'),

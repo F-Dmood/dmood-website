@@ -83,7 +83,7 @@ def apply_ap(h):
     h=_ap(h)
     s=h.index('<div class="slot" data-s="chisiamo"');a=h.index('<div class="alt on" data-a="29"',s);b=end(h,a);x=h[a:b]
     R=[('<p class="lab">Cos’è il modello AI First?</p>','<p class="lab">Cos’è il modello AI First?</p>'),
-       ('<h2>Un nuovo modo di lavorare e collaborare.</h2>','<h2>Il modello con cui rendiamo l’AI<br class="ap-dbr"> parte integrante del lavoro di&nbsp;tutti&nbsp;i&nbsp;giorni.</h2>'),
+       ('<h2>Un nuovo modo di lavorare e collaborare.</h2>','<h2>Il modello con cui rendiamo l’AI<br class="ap-dbr"> parte del lavoro di&nbsp;tutti&nbsp;i&nbsp;giorni.</h2>'),
        ('Un modello aziendale in cui l’intelligenza artificiale diventa parte integrante dell’operatività delle persone e del funzionamento dell’organizzazione.','Progettiamo l’adozione dell’intelligenza artificiale insieme alle persone, intervenendo su due livelli complementari.'),
        ('Le persone lavorano meglio e producono di più.','Amplifichiamo le capacità delle persone.'),
        ('Potenziamo le capacità delle persone con strumenti precisi, sicuri e integrati nel contesto aziendale, migliorando la produttività e la qualità del lavoro.','Sviluppiamo strumenti AI sicuri e integrati con i sistemi aziendali, a supporto delle attività quotidiane e specialistiche.'),
