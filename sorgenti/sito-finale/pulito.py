@@ -33,5 +33,7 @@ h=h.replace('</body>','<script>(function(){var c="nr tw3 '+PZ+'".split(" ");func
 import re as _re
 TIT='Dmood · Il modello AI First';DES='Dmood AI Business Engineering'
 h=_re.sub(r'<title>[^<]*</title>','<title>'+TIT+'</title><meta name="description" content="'+DES+'"><meta property="og:type" content="website"><meta property="og:title" content="'+TIT+'"><meta property="og:description" content="'+DES+'"><meta property="og:site_name" content="Dmood"><meta name="twitter:card" content="summary">',h,count=1)
+# Fabio 31/12/2026: «Cos'è il modello AI First?» con quattro blocchi e modali chiare, tolta «Come operiamo» (tre-livelli/build6.py)
+import sys as _s;_s.path.insert(0,'/mnt/project-files/sito-ai-first/tre-livelli');import build6 as _b6;h=_b6.applica(h)
 open(os.path.join(D,'..','sito-pulito','index.html'),'w').write(h)
 print('pulito',len(h.encode()))
